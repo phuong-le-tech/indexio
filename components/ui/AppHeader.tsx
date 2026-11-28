@@ -14,7 +14,7 @@ interface AppHeaderProps {
 export function AppHeader({ totalLinks, menuItems, onAdd }: AppHeaderProps) {
   return (
     <header className="border-b border-[var(--color-line)]">
-      <div className="mx-auto flex min-h-24 w-full max-w-[var(--container-wide)] flex-wrap items-center justify-between gap-3 px-5 py-5 sm:px-8">
+      <div className="mx-auto flex min-h-24 w-full max-w-none flex-wrap items-center justify-between gap-3 px-5 py-5 sm:px-8">
         <div className="flex min-w-0 items-baseline gap-4">
           <span className="font-display text-3xl text-[var(--color-ink)]">Indexio<span className="text-[var(--color-accent)]">.</span></span>
           <span className="hidden font-mono text-[length:var(--text-xs)] text-[var(--color-ink-3)] sm:inline">A personal link index</span>
